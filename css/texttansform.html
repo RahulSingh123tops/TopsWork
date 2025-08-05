@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STyle>
+
+
+        .first{
+            text-transform: capitalize;
+        }
+        .box-1{
+            width: 100px;
+            height: 150px;
+            border: 1px solid black;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow:clip;
+        }
+        .box2{
+            width: 200px;
+            height: 100px;
+            border: 1px solid black;
+            writing-mode: vertical-lr;
+        }
+        .box-3{
+            width: 300px;
+            height: 200px;
+            text-orientation:upright;
+        }
+    </STyle>
+</head>
+<body>
+    <p class="box-1 box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Excepturi tempora modi obcaecati nostrum, veniam distinctio
+          animi nobis facilis ipsa non fugit necessitatibus placeat amet
+           consectetur dicta eos minus adipisci saepe.</p>
+
+           <p class="first ">
+           Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Excepturi tempora modi obcaecati nostrum, veniam distinctio
+          animi nobis facilis ipsa non fugit necessitatibus placeat amet
+           consectetur dicta eos minus adipisci saepe. 
+           </p>
+
+           <div class="box2 ">
+           <p  style="text-orientation:sideways-right;" >
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Excepturi tempora modi obcaecati nostrum, veniam distinctio
+          animi nobis facilis ipsa non fugit necessitatibus placeat amet
+           consectetur dicta eos minus adipisci saepe.
+           </p>
+           </div>
+
+           <div class="box-3 box" style="text-orientation:upright;">
+            <h1>tops tech</h1>
+            <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Excepturi tempora modi obcaecati nostrum, veniam distinctio
+          animi nobis facilis ipsa non fugit necessitatibus placeat amet
+           consectetur dicta eos minus adipisci saepe.  
+            </p>
+           </div>
+    
+</body>
+</html>
